@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Guess Who</title>
+
+<h1>Guess Who? ZZZ</h1>
+<button onclick="resetBoard()">Reset Board</button>
+<img src="decor.png" alt="Decoration" class="side-image">
+
+  <style>
+    h1 {
+      text-align: center;
+      font-size: 48px;
+      margin: 20px 0 10px;
+      color: #ff6fae;
+
+     text-shadow: 
+      2px 2px 0 #fff,
+      4px 4px 0 rgba(0,0,0,0.15);
+    }
+    body {
+      font-family: Arial, sans-serif;
+      background-image: url("background.jpg");
+      background-size: cover;
+      background-repeat: no-repeat;
+    }
+    .side-image {
+      position: fixed;    /* keeps it in place even if you scroll */
+      top: 90%;           /* vertical center */
+      right: 5px;        /* 20px from the right edge */
+      transform: translateY(-50%); /* perfect vertical centering */
+      width: 300px;       /* adjust size as needed */
+      z-index: 10;        /* makes sure it’s above background */
+    }
+    .board {
+      display: grid;
+      grid-template-columns: repeat(10, 150px);
+      gap: 10px;
+
+      margin: 0 auto;       /* centers the grid horizontally */
+      padding: 20px;        /* optional: some space around the grid */
+    }
+
+    .card {
+      width: 150px;
+      cursor: pointer;
+
+      border: 3px solid pink;
+      border-radius: 16px;
+    }
+
+    .off {
+      opacity: 0.2;
+    }
+    .card:hover {
+      border-color: blue;   /* turns border blue when mouse is over the card */
+    }
+
+    button {
+      margin-bottom: 15px;
+      padding: 8px 14px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <div class="board">
+    <img src="wise.jpg" class="card" onclick="toggle(this)">
+    <img src="nangongyu.jpg" class="card" onclick="toggle(this)">
+    <img src="alice.jpg" class="card" onclick="toggle(this)">
+    <img src="lighter.jpg" class="card" onclick="toggle(this)">
+    <img src="lycaon.jpg" class="card" onclick="toggle(this)">
+    <img src="vivian.jpg" class="card" onclick="toggle(this)">
+    <img src="nicole.jpg" class="card" onclick="toggle(this)">
+    <img src="jufufu.jpg" class="card" onclick="toggle(this)">
+    <img src="nekomata.jpg" class="card" onclick="toggle(this)">
+    <img src="yeshunguang.jpg" class="card" onclick="toggle(this)">
+
+    <img src="yeshuyuan.jpg" class="card" onclick="toggle(this)">
+    <img src="anton.jpg" class="card" onclick="toggle(this)">
+    <img src="seed.jpg" class="card" onclick="toggle(this)">
+    <img src="ben.jpg" class="card" onclick="toggle(this)">
+    <img src="caesar.jpg" class="card" onclick="toggle(this)">
+    <img src="panyinhu.jpg" class="card" onclick="toggle(this)">
+    <img src="soukaku.jpg" class="card" onclick="toggle(this)">
+    <img src="trigger.jpg" class="card" onclick="toggle(this)">
+    <img src="astrayao.jpg" class="card" onclick="toggle(this)">
+    <img src="grace.jpg" class="card" onclick="toggle(this)">
+
+    <img src="dialyn.jpg" class="card" onclick="toggle(this)">
+    <img src="yidhari.jpg" class="card" onclick="toggle(this)">
+    <img src="yixuan.jpg" class="card" onclick="toggle(this)">
+    <img src="zhao.jpg" class="card" onclick="toggle(this)">
+    <img src="lucy.jpg" class="card" onclick="toggle(this)">
+    <img src="banyue.jpg" class="card" onclick="toggle(this)">
+    <img src="corin.jpg" class="card" onclick="toggle(this)">
+    <img src="miyabi.jpg" class="card" onclick="toggle(this)">
+    <img src="sunna.jpg" class="card" onclick="toggle(this)">
+    <img src="aria.jpg" class="card" onclick="toggle(this)">
+
+    <img src="belle.jpg" class="card" onclick="toggle(this)">
+    <img src="manato.jpg" class="card" onclick="toggle(this)">
+    <img src="janedoe.jpg" class="card" onclick="toggle(this)">
+    <img src="bigdaddy.jpg" class="card" onclick="toggle(this)">
+    <img src="evelyn.jpg" class="card" onclick="toggle(this)">
+    <img src="pulchra.jpg" class="card" onclick="toggle(this)">
+    <img src="qingyi.jpg" class="card" onclick="toggle(this)">
+    <img src="fairy.jpg" class="card" onclick="toggle(this)">
+    <img src="hugo.jpg" class="card" onclick="toggle(this)">
+    <img src="sarah.jpg" class="card" onclick="toggle(this)">
+
+  </div>
+
+  <script>
+    function toggle(image) {
+      image.classList.toggle("off");
+    }
+
+    function resetBoard() {
+      const cards = document.querySelectorAll(".card");
+      cards.forEach(function(card) {
+        card.classList.remove("off");
+      });
+    }
+
+
+  </script>
+
+</body>
+</html>
